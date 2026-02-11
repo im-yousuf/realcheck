@@ -1,0 +1,6 @@
+
+{
+  "name": "TrustSignal - AI + Arduino Review Validator",
+  "description": "A privacy-respecting fake review detection system combining AI text analysis with real-world sensor data from Arduino.",
+  "requestFramePermissions": []
+}
